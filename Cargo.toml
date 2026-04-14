@@ -58,7 +58,7 @@ azure_identity = { version = "0.28", default-features = false }
 azure_core = { version = "0.28", default-features = false }
 typespec_client_core = { default-features = false, version = "0.7.0" }
 base64 = "0.22"
-bytes = { version = "1.10", features = ["serde"] }
+bytes = { version = "1.11", features = ["serde"] }
 chrono = { version = "0.4", features = ["serde"] }
 clap = { version = "4.5", features = ["derive"] }
 clocksource = "0.8"
@@ -91,7 +91,7 @@ indexmap = { version = "2.9", features = ["serde"] }
 insta = { version = "1.38", features = ["json", "redactions", "filters"] }
 ipnet = { version = "2.11", features = ["serde"] }
 itertools = "0.14"
-jsonwebtoken = { version = "10.0", features = ["aws_lc_rs"] }
+jsonwebtoken = { version = "10.3", features = ["aws_lc_rs"] }
 lazy_static = "1.4"
 libc = "0.2"
 notify = "8.0"
